@@ -1,0 +1,207 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* Header */
+
+header{
+    background:black;
+    padding:15px 40px;
+
+    position:sticky;
+    top:0;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:red;
+    font-size:30px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:red;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+
+    background:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1400&auto=format&fit=crop')
+    no-repeat center center/cover;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:10px;
+}
+
+.hero-content h2{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    margin-bottom:20px;
+    font-size:20px;
+}
+
+.hero-content button{
+    padding:12px 25px;
+    border:none;
+    background:red;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:18px;
+}
+
+.hero-content button:hover{
+    background:darkred;
+}
+
+/* Trainers */
+
+.trainers{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.trainers h2{
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.trainer-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.trainer-card{
+    width:300px;
+    background:#222;
+    border-radius:10px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.trainer-card:hover{
+    transform:scale(1.05);
+}
+
+.trainer-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.trainer-card h3{
+    margin:15px 0;
+}
+
+.trainer-card p{
+    margin-bottom:20px;
+}
+
+/* Membership */
+
+.membership{
+    padding:60px 20px;
+    text-align:center;
+    background:#1a1a1a;
+}
+
+.membership h2{
+    margin-bottom:20px;
+}
+
+/* About */
+
+.about{
+    padding:100px 20px;
+    text-align:center;
+}
+
+/* Services */
+
+.services{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.service-box{
+    background:#222;
+    margin:20px auto;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* Contact */
+
+.contact{
+    padding:100px 20px;
+    text-align:center;
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+    }
+
+    .hero-content h2{
+        font-size:40px;
+    }
+
+}
